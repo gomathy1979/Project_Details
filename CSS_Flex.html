@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two Column Layout - Flexbox</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      display: flex; /* Flexbox layout */
+    }
+    .nav {
+      flex: 1;            /* Navigation takes 1 part */
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+    }
+    .content {
+      flex: 3;            /* Content takes 3 parts */
+      background: #ecf0f1;
+      padding: 20px;
+    }
+    /* Responsive: stack columns on small screens */
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="nav">Navigation Menu</div>
+    <div class="content">Main Content Area</div>
+  </div>
+</body>
+</html>

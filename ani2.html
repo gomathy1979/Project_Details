@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Define spin animation */
+@keyframes spinEmoji {
+  from 
+	{
+    	transform: rotate(0deg);
+  	}
+  to {
+    	transform: rotate(360deg);
+     }
+}
+
+
+/* Apply animation to emoji */
+.emoji {
+  font-size: 100px;                 /* make emoji big */
+  display: block;
+  text-align: center;
+  margin-top: 50px;
+  animation: spinEmoji 3s linear infinite;
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Rotating Emoji Example</h2>
+
+<div class="emoji">😎</div>
+
+</body>
+</html>

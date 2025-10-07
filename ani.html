@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Define the rotation animation */
+@keyframes spinLogo {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Apply animation to the logo image */
+img {
+  width: 200px;                /* adjust logo size */
+  display: block;
+  margin: 50px auto;           /* center the logo */
+  animation-name: spinLogo;    /* use the animation */
+  animation-duration: 4s;      /* one full spin = 4 seconds */
+  animation-iteration-count: infinite; /* repeat forever */
+  animation-timing-function: linear;   /* smooth constant speed */
+}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;">Rotating Logo Example</h2>
+
+<!-- Replace this with your own college logo -->
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2015.png" alt="Logo">
+
+</body>
+</html>

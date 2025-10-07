@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animation Example</title>
+  <style>
+    /* 1) Define the animation */
+    @keyframes myAnim {
+      0%   { transform: translateY(20px); opacity: 0; } /*moves the element 20 pixels downward along the Y-axis,completely invisible */
+      50%  { transform: translateY(0);     opacity: 1; }
+      100% { transform: translateY(-10px); opacity: 0.8; } /* negative value moves upward */
+    }
+
+    /* 2) Apply animation to element */
+    .animated-text {
+      font-size: 28px;
+      font-weight: bold;
+      color: darkblue;
+      animation: myAnim 2s ease-in-out infinite alternate;
+      /* name | duration | timing | iteration | direction */
+    }
+  </style>
+</head>
+<body>
+  <h1 class="animated-text">Hello, I am moving!</h1>
+</body>
+</html>

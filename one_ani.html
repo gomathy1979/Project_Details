@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Keyframe Animation</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: #3498db;
+      position: relative;
+      animation: moveRight 3s linear infinite;   
+
+    }
+
+    /* Keyframe animation */
+    @keyframes moveRight {
+      0%   { left: 0; }
+      50%  { left: 200px; }
+      100% { left: 0; }
+    }
+ </style>
+</head>
+<!--
+ .box div moves horizontally from left: 0 to left: 200px and back.
+animation: moveRight 3s linear infinite; means the animation takes 3 seconds per cycle, moves linearly, and repeats infinitely.
+@keyframes moveRight defines the stages of the animation.  -->
+
+
+
+ 
+<body>
+  <div class="box"></div>
+</body>
+</html>

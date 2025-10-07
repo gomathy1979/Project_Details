@@ -1,0 +1,7 @@
+tr:hover {
+  background-color: lightyellow; /* Highlight row on hover */
+}
+td:hover {
+  background-color: lightblue;
+  color: white;
+}  

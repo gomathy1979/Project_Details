@@ -1,0 +1,35 @@
+<!-- Bouncing animation -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bouncing Animation</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    .ball {
+      width: 80px;
+      height: 80px;
+      background-color: #e74c3c;
+      border-radius: 50%;
+      position: relative;
+      animation: bounce 2s ease-in-out infinite;  <!-- ease-in-out → Starts slowly, speeds up in the 								middle, and slows down at the end.-->
+    }
+
+    @keyframes bounce {
+      0%, 100% { top: 0; }
+      50%      { top: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ball"></div>
+</body>
+</html>
